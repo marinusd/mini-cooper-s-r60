@@ -1,3 +1,13 @@
+A 2016 Cooper S ALL4 (R60 N18) in limp mode cuts boost and caps power because the engine computer (DME) detected a fault—frequently triggered by Valvetronic adjustment errors, turbo boost regulation issues, or low battery voltage.
+
+What to Check Right Away
+
+1. Scan for BMW/MINI-Specific Codes: Standard generic OBD2 scanners often miss or hide the exact DME sub-codes. Use a BMW/MINI-capable scanner (such as Foxwell, Schwaben, BimmerLink, or ISTA) to read the stored hex codes—especially if a boost cutoff code like 2C57 or 2C58 ("charging pressure control switched off as consequence") is paired with a Valvetronic or timing code.
+2. Test Battery Voltage: On 2016 R60s, a weak or aging battery is a very common trigger for false Valvetronic, boost, and camshaft sensor limp-mode faults. Have the battery load-tested before replacing expensive engine parts.
+3. Check Oil Level & Leaks at the Valve Cover: Low or dirty oil directly affects Valvetronic and VANOS operation. Also inspect the Valvetronic actuator motor and eccentric shaft sensor connectors on top of the valve cover for oil seepage or loose plugs.
+4. Inspect Turbo Vacuum Lines & Intake Boots: Look for cracked or popped-off vacuum lines running to the turbo wastegate, as well as split intercooler/charge pipes or a torn diverter valve diaphragm, which will instantly drop the car into limp mode under acceleration.
+
+
 # Mini R60 N18 Valvetronic Trouble Codes
 
 Common Mini R60 N18 turbo Valvetronic trouble codes include 2DCE (no adjustment possible), 2DD0 (control deviation warning threshold exceeded), 2DCF (actuator position/limit learning issues), 285E (adjustment range), and P1048 (Valvetronic actuator fault), often showing up alongside turbo or boost codes like 2C57 or 2CB3. [1][2][3][4]
@@ -17,13 +27,4 @@ Common Mini R60 N18 turbo Valvetronic trouble codes include 2DCE (no adjustment 
 
 This walkthrough shows how the Valvetronic eccentric shaft, rockers, and intermediate levers fit together on N12, N16, and N18 engines if you need to inspect mechanical wear:
 
-If you share the exact fault codes you pulled, the model year, and any symptoms (like limp mode, rough idle, or loss of boost), I can help narrow down what to check first.
 
-<!-- Citation link definitions (copied from Gemini; these are relative redirect links and will not resolve outside Gemini) -->
-[1]: /goto?url=CAESgwEBxCJF19BUlohXpSzxwIER0U_v48IwB7-Cg1bhAdaBBoe2NX-cY-iEZ-GwR33QoXTEwneJaVFzVZp9bOkcducqb1RLxTftS6-iw-6e5-cBs5rWVj2PfmmDgMrAgJbHxqeps5H3PztWW5xvkIvHOE96nzADIbDrNNkwOj2VdZ2m3iGz_Q
-[2]: /goto?url=CAESegHEIkXXrDtJBZMN7u0TFJetU7F23sV2iiNkxIiN2nIFwtNrwMeH0LE-1-SY1woiRpx5WNmG1N3QzottKbdtFLKRwod_MJo8KCes0_H-SyckQmpw7zNUayQnxr6HbEWuBv-JGFiAM2vfq7vLj5QANMzCuZYmqeIVlVkj
-[3]: /goto?url=CAESuQEBxCJF18eWbbADm_xSbykSWoATcsjCuWwL-jUYF-qZhP7KoUZc5COMnZo7UQPICiD16XGU_uOSnbUZQSmYvB9_10C_f2cR11OKRTbhg6q32r5Cfr4vEL6Qev13Z3VwxdcruAWneSd6KMg2lQWsTfsflrPqoewspVKaOarww2BgS7LEyga0covHsjCU6BvVeduKgp1jcNiJSSHmPhc5Yo1zeeIc963v368c5JnMrnWXu5cIUsiJb1dxVg
-[4]: /goto?url=CAESsAEBxCJF1ysJUjSrWoTlgSpsYywNkolKJcvP8138JW-F-i6xF6_4HvAexRkrof9TABWhKIpI9NG-tFurydFHN02xwDVrdvdUp3tT1GRSyTtozysR8yQBfFZ9VrVAAXRolBmWxlymEIs8B4NMPYL5vDrE3LAetF5jbyyTdspTDOhuDzxnxB4Rz1VVs3WWvApIteVdPXVnCQFsrMPMg1K661lyKV0K0i08bfTGuAKkyUB2fA
-[5]: /goto?url=CAEScgHEIkXXY19hxeIZj8WG9h2Pzpnrb3D4gThYJbnlGlseLWGwFtsXhxicgE9MfNbNKaT7SKh4xxulen65bZe71W5-l_qgPfi0UEAG2vH1acPopdd0rouhb1TO8WKAgFU3zdnzRM4-zxbkIyOILSuA_Lgnxw
-[6]: /goto?url=CAEStAEBxCJF1-KsO7uNrA0LCElM52PCHYbXMtllnri4KSVox9FM6QvJFJ6nolI7zG1-kWxmm1YhkxwTtDKiN88QsLMqweZ2miUK6DAt1kemsix3eHpTOM6xkppx8y5Kf4xwPwRUPRrLDt49cEBUqBi-sce5RGLIi7q1NYrV10lRIjSiwOxKHyg_2JrCupYMRzywzjPXAdL_Tb-PYhpqFyGXzXTAaBJX5_6x3VZdHDi_iXcZv6nZt5k
-[7]: /goto?url=CAESfQHEIkXXv7F8pBj_lTtnG0JdD_B0_5fZBSpF-KnLGKN43d3gRdAjsdUJNoH-QqFK5-lw4-CMrXDh61dP-IAXd4WA0uqPN0NJeFCJHeIMIAgr84cBvLGC45gArxmtgyXLWPFCaMK31pBLV8SN9WqDb-2v5A3-_VMKGFRJMsJA
